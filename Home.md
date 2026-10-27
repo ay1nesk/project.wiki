@@ -16,3 +16,18 @@ Telegram-бот для формирования и отслеживания пр
 - [Команда проекта](https://github.com/ay1nesk/project/wiki/Team)
 ## Процесс разработки
 - [Процесс разработки проекта](https://github.com/ay1nesk/project/wiki/Development)
+## Требования
+- [Функциональные требования (Requirements)](https://github.com/ay1nesk/project/wiki/Requirements)
+  - [F1. Регистрация и онбординг](https://github.com/ay1nesk/project/wiki/Feature-Onboarding)
+  - [F2. Управление привычками](https://github.com/ay1nesk/project/wiki/Feature-Habits)
+  - [F3. Напоминания](https://github.com/ay1nesk/project/wiki/Feature-Reminders)
+  - [F4. Отметка выполнения](https://github.com/ay1nesk/project/wiki/Feature-Tracking)
+  - [F5. Статистика и история](https://github.com/ay1nesk/project/wiki/Feature-Stats)
+  - [F6. Подписка Pro](https://github.com/ay1nesk/project/wiki/Feature-Subscription)
+  - [F7. Администрирование](https://github.com/ay1nesk/project/wiki/Feature-Admin)
+- [Нефункциональные требования (Non-functional-requirements)](https://github.com/ay1nesk/project/wiki/Non-functional-requirements)
+## Архитектура
+- [Архитектура HLD (Architecture)](https://github.com/ay1nesk/project/wiki/Architecture)
+## Декомпозиция и бэклог
+- [Структурная декомпозиция работ (WBS)](https://github.com/ay1nesk/project/wiki/WBS)
+- [Бэклог задач (Issues)](https://github.com/ay1nesk/project/issues)
