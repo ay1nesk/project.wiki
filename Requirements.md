@@ -26,13 +26,13 @@
 | F7 | Администрирование | Метрики бота, рассылки | `/admin` | UC-14, UC-15 | Could | Release-1 |
 
 ### Страницы функций
-- [F1. Регистрация и онбординг](Feature-Onboarding)
-- [F2. Управление привычками](Feature-Habits)
-- [F3. Напоминания](Feature-Reminders)
-- [F4. Отметка выполнения](Feature-Tracking)
-- [F5. Статистика и история](Feature-Stats)
-- [F6. Подписка Pro](Feature-Subscription)
-- [F7. Администрирование](Feature-Admin)
+- [F1. Регистрация и онбординг](https://github.com/ay1nesk/project/wiki/Feature%E2%80%90Onboarding)
+- [F2. Управление привычками](https://github.com/ay1nesk/project/wiki/Feature%E2%80%90Habits)
+- [F3. Напоминания](https://github.com/ay1nesk/project/wiki/Feature%E2%80%90Reminders)
+- [F4. Отметка выполнения](https://github.com/ay1nesk/project/wiki/Feature%E2%80%90Tracking)
+- [F5. Статистика и история](https://github.com/ay1nesk/project/wiki/Feature%E2%80%90Stats)
+- [F6. Подписка Pro](https://github.com/ay1nesk/project/wiki/Feature%E2%80%90Subscription)
+- [F7. Администрирование](https://github.com/ay1nesk/project/wiki/Feature%E2%80%90Admin)
 
 ## Сводный список пользовательских сценариев
 
