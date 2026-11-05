@@ -30,3 +30,6 @@ Telegram-бот для формирования и отслеживания пр
 ## Декомпозиция и бэклог
 - [Структурная декомпозиция работ (WBS)](https://github.com/ay1nesk/project/wiki/WBS)
 - [Бэклог задач (Issues)](https://github.com/ay1nesk/project/issues)
+## Оценка и расписание
+- [Оценка задач, PERT, критический путь](https://github.com/ay1nesk/project/wiki/Estimation)
+- [GitHub Project](https://github.com/ay1nesk/project/projects)
