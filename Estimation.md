@@ -63,7 +63,7 @@
 
 - GitHub Project «Оценки»: https://github.com/users/ay1nesk/projects/1/views/3
 - GitHub Project «Blocked Tasks»: https://github.com/users/ay1nesk/projects/1/views/4
-- GitHub Project «Текущий спринт»: 
+- GitHub Project «Текущий спринт»: https://github.com/users/ay1nesk/projects/1/views/6
 - GitHub Project «Road Map»: https://github.com/users/ay1nesk/projects/1/views/5
 - Вехи: https://github.com/ay1nesk/project/milestones
 - Бэклог: https://github.com/ay1nesk/project/issues
