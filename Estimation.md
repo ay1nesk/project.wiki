@@ -73,4 +73,3 @@
 - Road Map: https://github.com/users/ay1nesk/projects/1/views/5
 - Вехи: https://github.com/ay1nesk/project/milestones
 - Бэклог: https://github.com/ay1nesk/project/issues
-- Задачи критического пути — все задачи разработки M1–M2, идут подряд без зазоров: #10–#28 и #32–#35. Ключевые по риску: #15 модели и миграции, #19 создание привычки, #22 планировщик, #25 отметка, #33 сервер.
