@@ -33,3 +33,5 @@ Telegram-бот для формирования и отслеживания пр
 ## Оценка и расписание
 - [Оценка задач, PERT, критический путь](https://github.com/ay1nesk/project/wiki/Estimation)
 - [GitHub Project](https://github.com/ay1nesk/project/projects)
+## Схема базы данных
+- [База данных](https://github.com/ay1nesk/project/wiki/Estimation)
