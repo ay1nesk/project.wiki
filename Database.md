@@ -2,8 +2,6 @@
 
 ![Схема БД HabitBot](https://raw.githubusercontent.com/ay1nesk/project/main/docs/db-schema.png)
 
-Исходник диаграммы: https://github.com/ay1nesk/project/blob/main/docs/db-schema.puml
-
 | Таблица | Назначение | Ключевые поля |
 |---|---|---|
 | users | пользователи бота | telegram_id (уникальный), тариф free/pro, часовой пояс (смещение в минутах, по умолчанию UTC+3) |
