@@ -1,7 +1,7 @@
 # Бюджет проекта
 
 Таблица бюджета (Google Таблицы, доступ на просмотр):
-[ССЫЛКА_НА_ТАБЛИЦУ](https://docs.google.com/spreadsheets/d/1cGXE4qhmdK73eypVfeH9JSDEiv3bTfi1/edit?usp=sharing&ouid=108596443799733914764&rtpof=true&sd=true)
+https://docs.google.com/spreadsheets/d/1U2oVy60pFRcYFLy5VBtKU6Iw3EBkrxsz_a_NfxsHv3A/edit?usp=sharing
 
 График «Estimate by Phase» в GitHub Projects:
 https://github.com/users/ay1nesk/projects/1/insights/1
