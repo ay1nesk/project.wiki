@@ -16,7 +16,7 @@ https://ay1nesk.github.io/project/
 
 Файл docs/_config.yml задаёт название сайта и исключает из публикации схемы db-schema.png, db-schema.puml и hld.puml. Они лежат в docs/ для страниц Database и Architecture в Wiki.
 
-## Зелёный прогона
+## Зелёный прогон
 
 Deploy docs to GitHub Pages #2, запущен автоматически после изменения docs/index.md, статус Success:
 https://github.com/ay1nesk/project/actions/runs/47631682865
