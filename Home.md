@@ -37,3 +37,5 @@ Telegram-бот для формирования и отслеживания пр
 - [База данных](https://github.com/ay1nesk/project/wiki/Database)
 ## Бюджет проекта
 - [Бюджет проекта](https://github.com/ay1nesk/project/wiki/Budget)
+## Документация для пользователей
+- [Публикация документации на GitHub Pages](https://github.com/ay1nesk/project/wiki/Pages)
